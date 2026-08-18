@@ -1,0 +1,25 @@
+artificial intelligence said dr johnson is transforming every aspect of our daily lives from selfdriving
+cars developed by companies like tesla waymo and cruise to virtual assistants such as siri alexa and google
+assistant ai is everywhere machine learning algorithms can now diagnose diseases with 95 accuracy they can
+predict weather patterns 72 hours in advance natural language processing nlp enables computers to understand
+and generate human language with remarkable fluency in 2023 openai released gpt4 which demonstrated 
+unprecedented capabilities in reasoning problemsolving the global ai market was valued at 1365 billion
+in 2022 and is projected to reach 18118 billion by 2030 ethical concerns including bias privacy and job 
+displacement remain critical challenges that researchers and policymakers must address the future of ai 
+concluded dr johnson depends on our ability to develop it responsibly can we achieve this goal only time 
+will tell
+
+
+
+All words: 144
+Unique words: 118
+
+Longest words:
+    problemsolving
+
+5 most used words:
+    and  6 
+    to  4 
+    in  4 
+    is  3 
+    ai  3 
